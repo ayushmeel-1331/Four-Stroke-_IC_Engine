@@ -1,10 +1,9 @@
 # 4-stroke-engine-
 
- **Project Overview**
+ ## Project Overview
 
-This project includes the complete **SolidWorks assembly of a basic internal combustion engine**, showcasing various key components like the **piston**, **crankshaft**, **connecting rod**, and **engine block**.
+This project presents the design and assembly of a **Four-Stroke Internal Combustion Engine** using **SolidWorks**. Each component was modeled individually with a focus on dimensional accuracy and assembled to replicate the engine's real-world mechanical operation. The project demonstrates key engineering concepts such as the crank-slider mechanism, piston motion, and component interaction while showcasing proficiency in  assembly design, and mechanical system development.
 
-The aim is to model mechanical motion realistically and highlight proper part interaction through parametric design and mate constraints.
 
 ---
 
